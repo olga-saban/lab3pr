@@ -1,0 +1,14 @@
+/Users/olga/RiderProjects/lab3pr/bin/Debug/net8.0/lab3pr
+/Users/olga/RiderProjects/lab3pr/bin/Debug/net8.0/lab3pr.deps.json
+/Users/olga/RiderProjects/lab3pr/bin/Debug/net8.0/lab3pr.runtimeconfig.json
+/Users/olga/RiderProjects/lab3pr/bin/Debug/net8.0/lab3pr.dll
+/Users/olga/RiderProjects/lab3pr/bin/Debug/net8.0/lab3pr.pdb
+/Users/olga/RiderProjects/lab3pr/obj/Debug/net8.0/lab3pr.GeneratedMSBuildEditorConfig.editorconfig
+/Users/olga/RiderProjects/lab3pr/obj/Debug/net8.0/lab3pr.AssemblyInfoInputs.cache
+/Users/olga/RiderProjects/lab3pr/obj/Debug/net8.0/lab3pr.AssemblyInfo.cs
+/Users/olga/RiderProjects/lab3pr/obj/Debug/net8.0/lab3pr.csproj.CoreCompileInputs.cache
+/Users/olga/RiderProjects/lab3pr/obj/Debug/net8.0/lab3pr.dll
+/Users/olga/RiderProjects/lab3pr/obj/Debug/net8.0/refint/lab3pr.dll
+/Users/olga/RiderProjects/lab3pr/obj/Debug/net8.0/lab3pr.pdb
+/Users/olga/RiderProjects/lab3pr/obj/Debug/net8.0/lab3pr.genruntimeconfig.cache
+/Users/olga/RiderProjects/lab3pr/obj/Debug/net8.0/ref/lab3pr.dll
