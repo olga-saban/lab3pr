@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("lab3pr")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9c8fe3f8797bfd34a8cb81b84b1c0a2a27036e6a")]
 [assembly: System.Reflection.AssemblyProductAttribute("lab3pr")]
 [assembly: System.Reflection.AssemblyTitleAttribute("lab3pr")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

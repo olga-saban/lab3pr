@@ -12,3 +12,4 @@
 /Users/olga/RiderProjects/lab3pr/obj/Debug/net8.0/lab3pr.pdb
 /Users/olga/RiderProjects/lab3pr/obj/Debug/net8.0/lab3pr.genruntimeconfig.cache
 /Users/olga/RiderProjects/lab3pr/obj/Debug/net8.0/ref/lab3pr.dll
+/Users/olga/RiderProjects/lab3pr/obj/Debug/net8.0/lab3pr.sourcelink.json
